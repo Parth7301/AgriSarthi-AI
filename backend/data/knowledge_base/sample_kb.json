@@ -1,0 +1,128 @@
+[
+  {
+    "chunk_id": "cotton_vegetative_aphid_001",
+    "source_document": "sample_kb.json",
+    "crop": "cotton",
+    "crop_botanical_family": "malvaceae",
+    "growth_stage": "vegetative",
+    "pest_or_disease": "Aphid infestation",
+    "disease_aliases": [
+      "aphid",
+      "plant louse",
+      "aphis gossypii",
+      "माहू"
+    ],
+    "symptom_keywords": [
+      "curling leaves",
+      "sticky honeydew",
+      "yellowing",
+      "stunted growth"
+    ],
+    "product_name": "Imidacloprid 17.8 SL",
+    "active_ingredient": "Imidacloprid",
+    "dose_per_acre": "100ml",
+    "water_volume": "200L",
+    "timing": "Early morning before 10am",
+    "spray_day": 20,
+    "safety_interval_days": 21,
+    "application_method": "Foliar spray",
+    "yield_loss_if_untreated": "20-30% yield loss if untreated",
+    "language": "en",
+    "advisory_text_native": null,
+    "raw_content": "cotton vegetative Aphid infestation symptoms: curling leaves sticky honeydew yellowing stunted growth. Product: Imidacloprid 17.8 SL 100ml per acre. Safety interval: 21 days. Yield loss if untreated: 20-30% yield loss if untreated",
+    "problem_type": "insect"
+  },
+  {
+    "chunk_id": "cotton_vegetative_aphid_002",
+    "source_document": "sample_kb.json",
+    "crop": "cotton",
+    "crop_botanical_family": "malvaceae",
+    "growth_stage": "vegetative",
+    "pest_or_disease": "Aphid infestation",
+    "disease_aliases": [
+      "aphid",
+      "plant louse"
+    ],
+    "symptom_keywords": [
+      "curling leaves",
+      "sticky honeydew",
+      "yellowing"
+    ],
+    "product_name": "Thiamethoxam 25 WG",
+    "active_ingredient": "Thiamethoxam",
+    "dose_per_acre": "40g",
+    "water_volume": "200L",
+    "timing": "Early morning",
+    "spray_day": 50,
+    "safety_interval_days": 28,
+    "application_method": "Foliar spray",
+    "yield_loss_if_untreated": "20-30% yield loss if untreated",
+    "language": "en",
+    "advisory_text_native": null,
+    "raw_content": "cotton vegetative Aphid infestation symptoms: curling leaves sticky honeydew yellowing. Product: Thiamethoxam 25 WG 40g per acre. Safety interval: 28 days. Yield loss if untreated: 20-30% yield loss if untreated",
+    "problem_type": "insect"
+  },
+  {
+    "chunk_id": "wheat_vegetative_rust_001",
+    "source_document": "sample_kb.json",
+    "crop": "wheat",
+    "crop_botanical_family": "poaceae",
+    "growth_stage": "vegetative",
+    "pest_or_disease": "Yellow rust",
+    "disease_aliases": [
+      "stripe rust",
+      "puccinia striiformis",
+      "पीला रतुआ"
+    ],
+    "symptom_keywords": [
+      "yellow stripes on leaves",
+      "yellow powder",
+      "striped lesions"
+    ],
+    "product_name": "Propiconazole 25 EC",
+    "active_ingredient": "Propiconazole",
+    "dose_per_acre": "200ml",
+    "water_volume": "200L",
+    "timing": "Morning",
+    "spray_day": 30,
+    "safety_interval_days": 30,
+    "application_method": "Foliar spray",
+    "yield_loss_if_untreated": "30-50% yield loss if untreated",
+    "language": "en",
+    "advisory_text_native": null,
+    "raw_content": "wheat vegetative Yellow rust symptoms: yellow stripes on leaves yellow powder striped lesions. Product: Propiconazole 25 EC 200ml per acre. Safety interval: 30 days. Yield loss if untreated: 30-50% yield loss if untreated",
+    "problem_type": "fungal"
+  },
+  {
+    "chunk_id": "tomato_fruiting_blight_001",
+    "source_document": "sample_kb.json",
+    "crop": "tomato",
+    "crop_botanical_family": "solanaceae",
+    "growth_stage": "fruiting",
+    "pest_or_disease": "Early blight",
+    "disease_aliases": [
+      "alternaria solani",
+      "alternaria blight",
+      "आगतपाना"
+    ],
+    "symptom_keywords": [
+      "dark brown spots",
+      "concentric rings",
+      "yellowing leaves",
+      "defoliation"
+    ],
+    "product_name": "Mancozeb 75 WP",
+    "active_ingredient": "Mancozeb",
+    "dose_per_acre": "400g",
+    "water_volume": "200L",
+    "timing": "Morning or evening",
+    "spray_day": 25,
+    "safety_interval_days": 7,
+    "application_method": "Foliar spray",
+    "yield_loss_if_untreated": "25-40% yield loss if untreated",
+    "language": "en",
+    "advisory_text_native": null,
+    "raw_content": "tomato fruiting Early blight symptoms: dark brown spots concentric rings yellowing leaves defoliation. Product: Mancozeb 75 WP 400g per acre. Safety interval: 7 days. Yield loss if untreated: 25-40% yield loss if untreated",
+    "problem_type": "fungal"
+  }
+]

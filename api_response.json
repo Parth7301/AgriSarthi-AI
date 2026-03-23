@@ -1,0 +1,28 @@
+{
+  "request_id": "test-001",
+  "status": "low_confidence",
+  "pipeline_stage_reached": "image_analysis",
+  "advisory": null,
+  "action_required": "Please upload 2–3 clear, close-up photos of affected leaves.",
+  "debug": {
+    "image_analysis": {
+      "standardized_disease_name": "unknown",
+      "cnn_label_raw": "unknown",
+      "aggregated_confidence": 0.0,
+      "low_confidence": true,
+      "affected_area_percent": 0,
+      "area_measurement_method": "confidence_proxy",
+      "severity": "LOW",
+      "multi_image_agreement": null,
+      "usable_image_count": 0,
+      "image_quality_note": null,
+      "quality_rejection_reason": "All images are too blurry or low quality.",
+      "ready_for_rag": false,
+      "recommended_action_if_not_ready": "Please upload 2–3 clear, close-up photos of affected leaves."
+    },
+    "rag_result": null,
+    "retrieval_strategy_used": null,
+    "retrieval_confidence": null,
+    "latency_ms": {}
+  }
+}
